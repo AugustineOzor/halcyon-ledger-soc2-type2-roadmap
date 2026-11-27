@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/halcyon-ledger-soc2-banner.jpg" alt="Halcyon Ledger: SOC 2 Type II implementation roadmap" width="100%">
+<img width="2560" height="840" alt="halcyon-ledger-soc2-banner" src="https://github.com/user-attachments/assets/f978ab36-477e-4015-8d3e-b2643730db90" />
+
 </p>
 
 # Halcyon Ledger · SOC 2 Type II Implementation Roadmap
@@ -77,7 +78,4 @@ The same IDs are used in every document, so each exception in the report can be 
 - Auditor liaison, PBC management and management responses to exceptions
 - Reading and explaining a SOC 2 report: opinion, system description, CUECs, CSOCs and exceptions
 
-## Author
 
-**Augustine Ozor** · AI Governance and GRC
-[LinkedIn](https://www.linkedin.com/in/augustinetettehozor/) · [Portfolio](https://augustineozor.github.io)
