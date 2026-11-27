@@ -50,10 +50,7 @@ Halcyon Ledger lost or delayed **9 enterprise deals worth about $3.1M in annual 
 
 ## How the pieces connect
 
-```
-Readiness (42 controls rated) ─► Gaps (G-01…G-18) ─► Controls (CTL-01…CTL-42) + Policies (POL-01…POL-14)
-        ─► Evidence plan ─► Observation period (deficiencies D-01…D-04) ─► Auditor tests (3 exceptions) ─► Report
-```
+<img width="3200" height="940" alt="halcyon-ledger-soc2-traceability-workflow" src="https://github.com/user-attachments/assets/d3479cb9-42b2-455e-8d85-eef4019acf0a" />
 
 The same IDs are used in every document, so each exception in the report can be traced back to its control, gap and readiness finding.
 
